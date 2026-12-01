@@ -267,6 +267,11 @@ nav.site-nav .nav-inner {
   white-space: nowrap;
 }
 .pill:hover { background: var(--accent); color: var(--white); }
+.pill-outline {
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--black);
+}
+.pill-outline:hover { box-shadow: inset 0 0 0 1px var(--accent); }
 
 .copy-icon {
   width: 13px;
@@ -732,8 +737,14 @@ footer.site-footer {
   gap: 5px;
 }
 .pub-abstract summary::-webkit-details-marker { display: none; }
-.pub-abstract summary::after { content: '↓'; transition: transform 0.2s; }
-.pub-abstract[open] summary::after { transform: rotate(180deg); }
+.pub-abstract summary::after {
+  content: '+';
+  font-size: 14px;
+  line-height: 1;
+  display: inline-block;
+  transition: transform 0.2s;
+}
+.pub-abstract[open] summary::after { transform: rotate(45deg); }
 .pub-abstract summary:hover { color: var(--black); }
 .pub-abstract .abstract-text {
   margin-top: 12px;
@@ -757,12 +768,13 @@ footer.site-footer {
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--accent);
-  background: var(--accent-light);
+  background: transparent;
+  border: 1px solid var(--accent);
   padding: 4px 10px;
   border-radius: 4px;
-  transition: opacity 0.15s;
+  transition: background 0.15s, color 0.15s;
 }
-.pub-link:hover { opacity: 0.7; }
+.pub-link:hover { background: var(--accent); color: var(--white); }
 
 /* Publications and working papers overview */
 .research-columns {
