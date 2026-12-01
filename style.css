@@ -1251,6 +1251,7 @@ a.course-card-link .course-card { height: 100%; }
   margin-top: 4px;
   transition: background 0.15s, color 0.15s;
 }
+.article-body > .article-arrow { align-self: flex-start; }
 .article-card:hover .article-arrow { background: var(--accent); color: var(--white); }
 
 /* ── SPOTIFY EMBEDS ── */
