@@ -1239,11 +1239,19 @@ a.course-card-link .course-card { height: 100%; }
   color: var(--gray-400);
 }
 .article-arrow {
+  display: inline-block;
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
   color: var(--accent);
+  border: 1px solid var(--accent);
+  padding: 4px 10px;
+  border-radius: 4px;
   margin-top: 4px;
+  transition: background 0.15s, color 0.15s;
 }
+.article-card:hover .article-arrow { background: var(--accent); color: var(--white); }
 
 /* ── SPOTIFY EMBEDS ── */
 .media-list { display: flex; flex-direction: column; }
